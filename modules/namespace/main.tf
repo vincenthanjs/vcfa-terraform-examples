@@ -8,13 +8,13 @@ resource "vcfa_supervisor_namespace" "supervisor_namespace" {
 
   storage_classes_initial_class_config_overrides {
     limit = "102400Mi"
-    name  = "vSAN Default Storage Policy"
+    name  = "storagepolicy-supervisor"
   }
 
   zones_initial_class_config_overrides {
-    cpu_limit          = "10000M"
+    cpu_limit          = "100M"
     cpu_reservation    = "0M"
-    memory_limit       = "10000Mi"
+    memory_limit       = "300Mi"
     memory_reservation = "0Mi"
     name               = var.zone_name
   }

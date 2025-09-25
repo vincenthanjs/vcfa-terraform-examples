@@ -18,7 +18,7 @@ data "vcfa_region" "region" {
 
 data "vcfa_storage_class" "sc" {
   region_id = data.vcfa_region.region.id
-  name      = "vSAN Default Storage Policy"
+  name      = "storagepolicy-supervisor"
 }
 
 resource "vcfa_content_library" "cl" {
@@ -54,6 +54,9 @@ module "supervisor_namespace" {
   zone_name = local.zone_name
   region_name = local.region_name
   vpc_name = local.vpc_name
+  vcfa_refresh_token = var.vcfa_refresh_token
+  vcfa_url = var.vcfa_url
+  vcfa_org = var.vcfa_org
 }
 
 resource "kubernetes_manifest" "virtual_machine_lb" {

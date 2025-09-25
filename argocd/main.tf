@@ -10,6 +10,9 @@ module "supervisor_namespace" {
   zone_name = local.zone_name
   region_name = local.region_name
   vpc_name = local.vpc_name
+  vcfa_refresh_token = var.vcfa_refresh_token
+  vcfa_url = var.vcfa_url
+  vcfa_org = var.vcfa_org
 }
 
 module "argocd-instance" {

@@ -11,6 +11,9 @@ module "supervisor_namespace" {
   zone_name = local.zone_name
   region_name = local.region_name
   vpc_name = local.vpc_name
+  vcfa_refresh_token = var.vcfa_refresh_token
+  vcfa_url = var.vcfa_url
+  vcfa_org = var.vcfa_org
 }
 
 
@@ -58,7 +61,7 @@ resource "kubernetes_manifest" "kubernetes_cluster" {
           },
           {
             "name"  = "storageClass",
-            "value" = "vsan-default-storage-policy"
+            "value" = "storagepolicy-supervisor"
           }
         ],
         "version" = "v1.32.0+vmware.6-fips"

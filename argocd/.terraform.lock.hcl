@@ -5,6 +5,7 @@ provider "registry.terraform.io/hashicorp/kubernetes" {
   version = "2.38.0"
   hashes = [
     "h1:5CkveFo5ynsLdzKk+Kv+r7+U9rMrNjfZPT3a0N/fhgE=",
+    "h1:soK8Lt0SZ6dB+HsypFRDzuX/npqlMU6M0fvyaR1yW0k=",
     "zh:0af928d776eb269b192dc0ea0f8a3f0f5ec117224cd644bdacdc682300f84ba0",
     "zh:1be998e67206f7cfc4ffe77c01a09ac91ce725de0abaec9030b22c0a832af44f",
     "zh:326803fe5946023687d603f6f1bab24de7af3d426b01d20e51d4e6fbe4e7ec1b",
@@ -24,6 +25,7 @@ provider "registry.terraform.io/vmware/vcfa" {
   version = "1.0.0"
   hashes = [
     "h1:KtTJR1mYdsfqAr2ByWtA9WbClH3k5DUK1gddLDQK6tA=",
+    "h1:SBss99lGtgAYjCRQtuHyH6fKbfwxdI7bOeLA7bGuT20=",
     "zh:065b54882db6c39b976aac3bbf93ffcbfb18fadc4a96f028f653d18ad70e9e44",
     "zh:07323e2636dd8616bd362dd335bdb9e05b7bdc1b3c60d1245b95e90332b56bd2",
     "zh:0b3c1abc708e80cf80b3b2e99b7a1d7a9b1d23101f16ea6e9f41188d69a224d0",

@@ -1,0 +1,6 @@
+vcfa_refresh_token = "eioVMPvmXkqDBxiebS1NLZWMF9mTX5bt"
+vcfa_url = "https://vcf-m02-auto01.acepod.com"
+vcfa_org = "acepod"
+vpc_name = "region01-Default-VPC"
+region_name = "region01"
+zone_name = "zone1"
